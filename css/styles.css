@@ -1,0 +1,112 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  background: #f5f7fa;
+  color: #1a1a1a;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+.header {
+  background: linear-gradient(135deg, #16a085, #1abc9c);
+  color: white;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+}
+
+.subtitle { font-size: 1.4rem; margin: 0.5rem 0; }
+.student-name { font-size: 1.8rem; font-weight: 800; }
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 4px solid #1abc9c;
+}
+
+h3 { margin: 1.4rem 0 0.8rem; color: #34495e; }
+
+ul, ol { padding-left: 1.4rem; margin: 1rem 0; }
+li { margin: 0.6rem 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0;
+}
+td {
+  border: 1px solid #e0e0e0;
+  padding: 0.9rem;
+}
+.score {
+  text-align: right;
+  font-weight: bold;
+  color: #27ae60;
+}
+
+/* PHOTOS – perfect size, not too big */
+.photo {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 14px;
+  margin: 1.2rem auto;
+  display: block;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+figcaption {
+  text-align: center;
+  color: #555;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* VIDEO – wallpaper thumbnail until clicked */
+.video-wrapper {
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem auto;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  background: #000;
+}
+
+.main-video {
+  width: 100%;
+  display: block;
+  border-radius: 18px;
+}
+
+.video-note {
+  text-align: center;
+  color: #555;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+
+/* Make play button bigger on phones */
+.main-video::-webkit-media-controls-play-button {
+  transform: scale(1.7);
+  background: rgba(255,255,255,0.9);
+  border-radius: 50%;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  body { padding: 2rem; }
+  .card { padding: 2.5rem; }
+}
